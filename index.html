@@ -1,0 +1,42 @@
+<!D name="theme-color" content="#111111"><meta name="description" content="Vitrine Urbana — moda para todos os dias.">
+  <title>Vitrine Urbana | Loja</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">V</span><span data-store>VITRINE<span class="brand-light"> URBANA</span></span></a>
+  <nav><a href="#colecao">Coleção</a><a href="#sobre">Sobre</a></nav>
+  <button class="cart-open" id="openCart" aria-label="Abrir carrinho">Sacola <span id="cartCount">0</span></button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><p class="eyebrow">NOVA COLEÇÃO · 2026</p><h1>Vista sua<br><em>próxima</em> versão.</h1><p>Peças essenciais, conforto de verdade e personalidade em cada detalhe.</p><a class="button dark" href="#colecao">Explorar coleção <span>↗</span></a></div>
+    <div class="hero-art"><div class="sun"></div><div class="hero-label">DROP<br>01 / 26</div><svg viewBox="0 0 440 500" role="img" aria-label="Ilustração de camiseta verde"><path d="M135 90 185 55Q220 83 255 55L305 90 390 145 345 220 300 195 300 440 140 440 140 195 95 220 50 145Z" fill="#9baa72"/><path d="M185 55Q220 130 255 55" fill="none" stroke="#293321" stroke-width="7"/><path d="M140 195 95 220M300 195 345 220" stroke="#293321" stroke-width="3"/><text x="220" y="285" text-anchor="middle" font-size="23" font-weight="700" letter-spacing="5" fill="#26301f">SLOW</text><text x="220" y="315" text-anchor="middle" font-size="13" letter-spacing="4" fill="#26301f">DOWN CLUB</text></svg><div class="hero-sticker">FEITO<br>PARA<br>VOCÊ.</div></div>
+  </section>
+  <section class="benefits"><span>✳ ENVIO PARA TODO O BRASIL</span><span>✳ PAGAMENTO SEGURO</span><span>✳ TROCA SIMPLIFICADA</span></section>
+  <section class="products section" id="colecao"><div class="section-head"><div><p class="eyebrow">ESCOLHIDOS A DEDO</p><h2>Peças em destaque<span>.</span></h2></div><p>Uma seleção para acompanhar<br>todos os seus momentos.</p></div><div class="product-grid" id="productGrid"></div></section>
+  <section class="about section" id="sobre"><div class="about-symbol">V.</div><div><p class="eyebrow">MENOS EXCESSO, MAIS ESTILO</p><h2>O básico nunca<br>foi tão <em>interessante.</em></h2><p>Modelagens confortáveis, cores que combinam com tudo e detalhes que fazem a diferença. Essa é a nossa ideia de vestir bem.</p></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">V</span> VITRINE URBANA</a><span>© 2026 · Feito para o seu dia a dia.</span><a href="mailto:contato@sualoja.com">Fale com a gente</a></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Carrinho de compras">
+  <div class="panel-head"><h2>Sua sacola <span id="panelCount">(0)</span></h2><button id="closeCart" class="icon-btn" aria-label="Fechar">×</button></div>
+  <div id="cartItems" class="cart-items"><p class="empty">Sua sacola está esperando por novidades.</p></div>
+  <div class="checkout">
+    <label for="cep">Calcular entrega pelo CEP</label><div class="cep-row"><input id="cep" inputmode="numeric" maxlength="9" placeholder="00000-000"><button id="calcShipping">Calcular</button></div>
+    <p id="addressPreview" class="hint">Informe seu CEP para localizar o endereço.</p>
+    <div class="address-fields"><input id="number" placeholder="Número" aria-label="Número"><input id="complement" placeholder="Complemento (opcional)" aria-label="Complemento"></div>
+    <p id="shippingInfo" class="hint">Frete: calcule seu CEP</p>
+    <div class="coupon-row"><input id="coupon" placeholder="Cupom de desconto"><button id="applyCoupon">Aplicar</button></div><p id="couponInfo" class="hint"></p>
+    <div class="totals"><div><span>Subtotal</span><strong id="subtotal">R$ 0,00</strong></div><div><span>Entrega</span><strong id="shippingValue">—</strong></div><div><span>Desconto</span><strong id="discount">R$ 0,00</strong></div><div class="grand"><span>Total</span><strong id="total">R$ 0,00</strong></div></div>
+    <button class="button dark full" id="checkoutBtn">Continuar para pagamento ↗</button>
+    <p class="secure">🔒 Seus dados são tratados com segurança.</p>
+  </div>
+</aside>
+<div class="modal" id="paymentModal" role="dialog" aria-modal="true" aria-labelledby="paymentTitle">
+  <button class="icon-btn modal-close" id="closePayment">×</button><p class="eyebrow">ÚLTIMA ETAPA</p><h2 id="paymentTitle">Como deseja pagar?</h2><p class="hint">Demonstração de checkout. Para receber pagamentos reais, conecte um gateway (Mercado Pago, PagBank ou Stripe).</p>
+  <div class="payment-options"><label><input type="radio" name="payment" value="PIX" checked><span>◈</span><b>PIX</b><small>Aprovação rápida</small></label><label><input type="radio" name="payment" value="Cartão de crédito"><span>▣</span><b>Cartão de crédito</b><small>Crédito</small></label><label><input type="radio" name="payment" value="Cartão de débito"><span>▤</span><b>Cartão de débito</b><small>Débito</small></label></div>
+  <div id="pixDemo" class="pix-demo">O QR Code / código PIX será gerado pelo provedor de pagamento após a integração.</div>
+  <button class="button dark full" id="finishOrder">Finalizar pedido demonstrativo</button>
+</div>
+<script src="script.js"></script>
+</body></html>
